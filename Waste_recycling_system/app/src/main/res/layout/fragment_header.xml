@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/headerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@drawable/green_gradient"
+    android:orientation="horizontal"
+    android:gravity="center_vertical">
+
+    <ImageView
+        android:id="@+id/appLogo"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/classify2"
+        android:contentDescription="App Logo" />
+
+    <TextView
+        android:id="@+id/appTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Waste Classification and Recycling System"
+        android:textSize="20sp"
+        android:textColor="#2E7D32"
+        android:textStyle="bold"
+        android:layout_marginStart="12dp" />
+</LinearLayout>

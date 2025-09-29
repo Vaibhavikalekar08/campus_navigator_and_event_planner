@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "864095470194",
+    "firebase_url": "https://myapplication-b7d81-default-rtdb.firebaseio.com",
+    "project_id": "myapplication-b7d81",
+    "storage_bucket": "myapplication-b7d81.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864095470194:android:b7eca83db2d3a1807f78eb",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDtvAh7WK61EviEHcOP6mG_mpA2H6ISfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
